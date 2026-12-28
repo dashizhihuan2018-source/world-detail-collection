@@ -11,52 +11,75 @@ export async function loadVehicle(n,progress,signal){
  const profiles=await response.json(),info=profiles[n];
  if(!info||info.number!==n||!/^CL\d{4}$/.test(n)||info.bytes>110000000)throw Error('本期未收录该车辆。');
  const output=new Uint8Array(info.bytes);
- let stored=0,cursor=0;
- const lengths=info.parts.map(()=>0);
- const announce=()=>progress(info,Math.min(99,Math.floor(lengths.reduce((a,b)=>a+b,0)*100/info.bytes)));
+ let stored=0,loaded=0,cursor=0,lastPercent=-1;
+ const announce=()=>{
+  const percent=Math.min(99,Math.floor(loaded*100/info.bytes));
+  if(lastPercent!==percent){lastPercent=percent;progress(info,percent)}
+ };
  const parts=info.parts.map((part,i)=>{
   const offset=stored;stored+=part.bytes;
-  if(part.path!==('paint-data/'+n+'/'+String(i).padStart(2,'0')+'.bin')||part.bytes>10485760)throw Error('车辆档案与文件不符。');
+  if(part.path!==('paint-data/'+n+'/'+String(i).padStart(2,'0')+'.bin')||part.bytes>10485760||part.bytes<1)throw Error('车辆档案与文件不符。');
   return {...part,offset};
  });
  if(stored!==info.bytes)throw Error('车辆长度不匹配。');
  announce();
- async function read(){
-  while(cursor<parts.length){
-   const i=cursor++,p=parts[i];
-   for(let t=0;t<3;t++){
+ // Each range is checked against the server's exact interval. Keep received
+ // bytes on a network interruption. A server without Range may send the full part.
+ const width=524288,jobs=[];
+ async function range(part,first,last,allowWhole){
+  let pos=first;
+  for(let t=0;t<6;t++){
+   if(signal.aborted)abort();
+   if(!available(n+'.glb'))throw Error('本期下载已关闭。');
+   const stop=new AbortController(),cancel=()=>stop.abort();signal.addEventListener('abort',cancel,{once:true});
+   let timer;
+   const reset=()=>{clearTimeout(timer);timer=setTimeout(cancel,28000)};
+   try{
+    reset();
+    const r=await fetch(new URL(part.path,import.meta.url),{signal:stop.signal,headers:{Range:'bytes='+pos+'-'+(last-1)},cache:'no-store',credentials:'omit',redirect:'error'});
+    let end=last;
+    if(r.status===206){
+     if(r.headers.get('Content-Range')!=='bytes '+pos+'-'+(last-1)+'/'+part.bytes||!['identity',null].includes(r.headers.get('Content-Encoding')))throw Error('文件范围错误。');
+    }else if(r.status===200&&allowWhole){
+     loaded-=pos;pos=0;end=part.bytes;
+    }else throw Error('服务器未能读取文件分段。');
+    function append(value){
+     if(pos+value.length>end)throw Error('文件长度不符。');
+     output.set(value,part.offset+pos);pos+=value.length;loaded+=value.length;reset();announce();
+    }
+    if(r.body?.getReader){
+     const reader=r.body.getReader();
+     for(;;){const {value,done}=await reader.read();if(done)break;append(value)}
+    }else append(new Uint8Array(await r.arrayBuffer()));
+    if(pos!==end)throw Error('下载不完整。');
+    return end;
+   }catch(e){
+    stop.abort();
     if(signal.aborted)abort();
-    const stop=new AbortController(),cancel=()=>stop.abort();signal.addEventListener('abort',cancel,{once:true});
-    let timer;const reset=()=>{clearTimeout(timer);timer=setTimeout(cancel,45000)};
-    try{
-     reset();
-     const r=await fetch(new URL(p.path,import.meta.url),{signal:stop.signal,cache:t===0?'default':'reload',credentials:'omit',redirect:'error'});
-     if(!r.ok)throw Error('暂时无法读取原面数成品。');
-     let size=0;
-     if(r.body&&r.body.getReader){
-      const reader=r.body.getReader();
-      for(;;){
-       const {value,done}=await reader.read();if(done)break;
-       if(size+value.length>p.bytes)throw Error('文件长度不符。');
-       output.set(value,p.offset+size);size+=value.length;lengths[i]=size;reset();announce();
-      }
-     }else{
-      const b=new Uint8Array(await r.arrayBuffer());size=b.byteLength;
-      if(size!==p.bytes)throw Error('文件长度不符。');
-      output.set(b,p.offset);lengths[i]=size;announce();
-     }
-     if(size!==p.bytes||await sha256(output.subarray(p.offset,p.offset+size))!==p.sha)throw Error('文件校验未通过。');
-     break;
-    }catch(e){
-     if(signal.aborted)abort();
-     lengths[i]=0;
-     if(t===2)throw Error('原面数成品载入失败。请检查网络后重试。');
-     await pause((t+1)*610);
-    }finally{clearTimeout(timer);signal.removeEventListener('abort',cancel)}
-   }
+    if(t===5)throw Error('网络中断，请重试。');
+    if(pos>=last){loaded-=pos-first;pos=first}
+    await pause(360*(t+1));
+   }finally{clearTimeout(timer);signal.removeEventListener('abort',cancel)}
   }
  }
- await Promise.all(Array.from({length:Math.min(3,parts.length)},()=>read()));
+ // Start with one request on each part. Add remaining ranges only after a valid 206.
+ for(const part of parts)jobs.push([part,0,Math.min(part.bytes,width),true]);
+ async function task(){
+  while(cursor<jobs.length){
+   const [part,first,last,probe]=jobs[cursor++];
+   const end=await range(part,first,last,probe);
+   if(probe)for(let a=end;a<part.bytes;a+=width)jobs.push([part,a,Math.min(part.bytes,a+width),false]);
+  }
+ }
+ // A single-part vehicle also needs parallel workers once range support is known.
+ const [file,start,until]=jobs[cursor++];
+ const firstEnd=await range(file,start,until,true);
+ for(let a=firstEnd;a<file.bytes;a+=width)jobs.push([file,a,Math.min(file.bytes,a+width),false]);
+ const batch=async()=>{await Promise.all(Array.from({length:Math.min(5,jobs.length-cursor)},()=>task()))};
+ while(cursor<jobs.length)await batch();
+ for(const p of parts){
+  if(await sha256(output.subarray(p.offset,p.offset+p.bytes))!==p.sha)throw Error('车身数据校验不符，已停止编辑。');
+ }
  if(signal.aborted)abort();
  if(await sha256(output)!==info.sha)throw Error('成品与档案不符，已停止编辑。');
  if(!available(n+'.glb'))throw Error('该文件暂未开放。');

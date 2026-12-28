@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import {GLTFLoader} from './vendor/viewer-tools.js';
 import {studio,disposeObject} from './studio.js';
-import {loadVehicle,recolor,paintedFile} from './paint-engine.js';
+import {loadVehicle,recolor,paintedFile} from './paint-engine.js?r=2';
 import {available} from './season.js';
 const by=id=>document.getElementById(id);
 const ui=document.createElement('dialog');
@@ -178,7 +178,7 @@ export async function openPaint(n,closed){
   const payload=await loadVehicle(n,(profile,percentage)=>{
    if(s!==active)return;
    by('paintName').textContent=profile.name;
-   loading.textContent=percentage===100?'正在准备三维视图…':'正在载入原面数模型 · '+percentage+'%';
+   loading.textContent=percentage===100?'正在准备三维视图…':'载入原面数模型 · '+(profile.bytes/1e6).toFixed(1)+' MB · '+percentage+'%';
   },s.load.signal);
   if(s!==active)return;
   Object.assign(s,payload);

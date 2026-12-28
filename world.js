@@ -129,7 +129,7 @@ async function edit(n,update=true){
  if(!detail.open)show(n,false);
  if(update)change({asset:n,paint:'1'},location.hash,true);
  try{
-  editor=await import('./paint.js');
+  editor=await import('./paint.js?r=2');
   if(request!==editSeq||!detail.open||current!==n||!available(a.file))return;
   editor.openPaint(n,()=>{
    if(request===editSeq&&current===n&&detail.open)change({asset:n,paint:''},location.hash);
