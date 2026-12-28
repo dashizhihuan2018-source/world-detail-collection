@@ -1,0 +1,188 @@
+﻿编号,名称,文件,格式,成品三角面数（含实例）,字节,作者,许可,处理说明,SHA-256
+CL0013,路虎卫士 110 越野车,CL0013.glb,GLB,650814,40373672,meeww,CC BY 4.0,移除车旁罩衣道具 Object_669，保留车辆。本次未再次减面。,d0463c8dba3fb43faf5c44f97757662d3e2bc0ce3490ac15fc85fdcae5808636
+CL0016,丰田 Sprinter Trueno AE86,CL0016.glb,GLB,706032,43453856,Martin Trafas,CC BY 4.0,移除影面 CarBody_Shadow。本次未再次减面。,457f2c255f38d47f0a6d4b8dbfb3530608a680773ed0b2d28d21ffe2ead23063
+CL0021,本田 Honda e 电动掀背车,CL0021.glb,GLB,1937620,105747588,Alex Murias,CC BY 4.0,使用作者浮点网格，去除展示地片与标志共 6 面，保留车漆、轮圈和车窗的材质调整。,59fcc8568ba3b4e5822965b23be410d3b921f2fb893c4770d403d59c9e6add6f
+CL0025,谢尔比 Cobra 427 敞篷跑车,CL0025.glb,GLB,153391,6238812,dixmp,CC BY 4.0,替换前灯组件，保留皮革座椅与轮毂等网格。以单独的皮革沟纹凸显左右座面，以铸造表面粗糙度区分轮心与侧排气的拉丝，沿用前版的独立光学灯组。,6ff0d555bd73f38b93947e8c386b459897de6644b4355cf18a365fb9424735a7
+CL0026,路特斯 Elise 敞篷跑车,CL0026.glb,GLB,754378,22627644,Stéphane Agullo,CC BY 4.0,移除顶篷三组 14456 面，以原座椅补副驾驶 10782 面。本次未再次减面。,fd1e1f952d4519abfb7527e2f15e138b97fe9e4e49fc6635a3c9fc1c2960dd17
+CL0037,铰接轮式装载机,CL0037.glb,GLB,94533,11124292,jstratandersen,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,477832c7944f902db9f35ae6a0d0d5e16e3b0806de5a7b31cf321575a9ba905f
+CL0040,菲亚特 850 Spider 敞篷车,CL0040.glb,GLB,142801,13779624,Lucas Soler,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,207ddb197c2379119f8a750b6289d8a69e71cedc56899ae8e5f43fba65b13cc5
+CL0041,奥斯汀 Mini 经典小车,CL0041.glb,GLB,956416,45997932,MMC Works,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,ee026ad39b998ad0c996383967a28bf6085c9f762afdf73eafa0f760d95853b1
+CL0048,Triban 公路车,CL0048.glb,GLB,278007,19759168,Tomaso,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,c4038efabc3b88001fe8725150eae633acfff06629400631551c53ead3698df2
+CL0050,城际柴油动车动力车,CL0050.glb,GLB,564519,26070236,timblewee,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,09153f0da9e60630ab7bf16aaf2a93fb6fe5473d665274ce969c87df4b521069
+CL0051,本田 CB400 街车,CL0051.glb,GLB,257281,17054868,mickeleanjelo,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,ff83d6665b0eb443fdab473001a8874bb136b415f19d53aee947b7908af10ffb
+CL0052,特斯拉 Model 3 轿车,CL0052.glb,GLB,684315,22670644,Ameer Studio,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,2cddfb83735a7d9c0beffaef84b7fad73b864b4b7bd7f24740f3f2eed3015c96
+CL0057,杜卡迪 Monster 街车,CL0057.glb,GLB,205629,9810628,Charly Hayoz,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,472611bb00e24dad50c21d1948041587c8984e4e9350490092bd724cc3f267b3
+CL0062,大众 I.D. R 电动爬山赛车,CL0062.glb,GLB,111185,10151080,tulex_art,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,7751cffac6b2ae2f35dffac37b3d16d98f888278d21005f8619f4b3267410443
+CL0065,A3 型快车蒸汽机车,CL0065.glb,GLB,934914,44576356,timblewee,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,c45b015c1c623ed850555221cdfbaacd19d172e60c9a026dc3c5281986ea1995
+CL0066,08 型连杆式调车机车,CL0066.glb,GLB,413466,19682960,timblewee,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,2d84157f82d8683be21d68b8585db66e3072ca149727f6299341747857910921
+CL0073,飞桥式巡航游艇,CL0073.glb,GLB,556061,29743124,BoatUS Foundation,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,a562f738e2deaf7b86bbda4137ae6e4495e2b60cd140939b2bc22f677c755340
+CL0081,雅马哈尾波运动艇,CL0081.glb,GLB,300008,15518428,BoatUS Foundation,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,c04569ab38cfcaceb0ab6e12325ce7803eaadc23228478865afac0d1f49d5395
+CL0082,日产 Micra 小型车,CL0082.glb,GLB,94329,7960716,Nissan France,CC BY 4.0,移除 ground_occlu 投影面。统一摆放和材质。沿用项目成品已有的贴图分辨率。,e7baa206c20fc806566d1e3d13dddc10b6bb7c852b91b8a2c59fb52d2945ab4e
+CL0088,梅赛德斯 SSK 长鼻跑车,CL0088.glb,GLB,1008776,39075672,freeReef,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,2c33f67d36d02442aaccbdf32d92a91ce313b0248cd04f0560ae2965f34371f1
+CL0090,Vespa 压制钢壳踏板车,CL0090.glb,GLB,342100,10095740,Stéphane Agullo,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,b57c990931df6047edeeec824ee0f1a0ba6bc5b7010d1724a4361bb0eaa59ec3
+CL0092,双浮筒休闲平台船,CL0092.glb,GLB,321613,19780008,BoatUS Foundation,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,b70753dd80057cd52aa15d065287966f3a34dca90b9377474304cb76eb75b0a9
+CL0094,哈雷 Road King 大型巡航摩托,CL0094.glb,GLB,658042,21493144,Comrade1280,CC BY 4.0,移除 Text003 文字 284 面及 Plane009 地面 2 面。统一摆放和材质。沿用项目成品已有的贴图分辨率。,78077a677c7dc40ac513a108f4d7c53ff2b677c361e24dea3d4c60bde0470612
+CL0095,红旗 H9 长轴轿车,CL0095.glb,GLB,127473,7011476,Davidson,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,7a804a2e40200d9afc1ab9e967faf9bfb06b0bfa1bbaf29292b80dc5286e37f6
+CL0097,JCB 3CX 两头忙挖掘装载机,CL0097.glb,GLB,152604,15564952,Kyle Burton,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,e66432bb841656c2cd010ebbcc205a729d544aa38cf6dbbd2c49b5d7b9758ae4
+CL0098,杜卡迪 Panigale V4 运动摩托,CL0098.glb,GLB,372664,18311592,ROY,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,37c11053a28add16d9918889156bf010a0e3fa5b8b413582cca008043ff81eff
+CL0103,芬兰铁路泵杆巡道车,CL0103.glb,GLB,984978,36805184,Traffic Museums Association / Trafiikki-museot,CC BY 4.0,统一摆放和材质。沿用项目成品已有的贴图分辨率。,5dd53e692a7a0be00037e7ab97e06866b8960a19222434fc593f51e819592626
+DL0027,铺面近摄 · 沥青包嵌卵石,DL0027.glb,GLB,270768,16953812,Amal Kumar / Poly Haven,CC0 1.0,由所列来源重建三维几何与表面材质。,e35364693e8744a33990e45f9d3aed158172bf6d466e0f7c7cc2b983ce6be2d1
+DL0028,铺面近摄 · 破损路面断口,DL0028.glb,GLB,272104,15857892,Dimitrios Savva / Poly Haven,CC0 1.0,由所列来源重建三维几何与表面材质。,1ffcf9b309b88512bbe0aeffb2cb12542652fa1d768e28fc974729f35b847694
+DL0030,地表近摄 · 森林枯枝落叶,DL0030.glb,GLB,271224,18114236,Charlotte Baglioni / Poly Haven,CC0 1.0,由所列来源重建三维几何与表面材质。,1dce6429aef134f7f91e629750a106f4174318a497cbec3cbaa8acfed0e83531
+DL0031,地表近摄 · 红土碎石,DL0031.glb,GLB,271192,18422944,Amal Kumar / Poly Haven,CC0 1.0,由所列来源重建三维几何与表面材质。,48deb3df927f176cc058708165f1c8890304a8fdf496744362b203d4921162df
+DL0034,铸铁路井与放射状石圈,DL0034.glb,GLB,156424,24277060,"Lennart Demes / ambientCG; Charlotte Baglioni / Poly Haven; Dario Barresi, Rico Cilliers / Poly Haven",CC0 1.0,由所列来源重建三维几何与表面材质。,f9ab0bf588848e8a38f9f8726522c1793842ffb09495b41dcd2e127d30091e27
+DL0035,裂岩 · 节理与立面,DL0035.glb,GLB,118256,14809956,"Dario Barresi, Rico Cilliers",CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,152bcfbc6cc634351860107a6e10fed776d31f5ce66847acfb50b7116bb75be7
+DL0036,潮间带 · 层状礁台,DL0036.glb,GLB,771724,39996748,Rob Tuytel,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,25d9b8521158ce838e56f6a42e7bd0c54b3052a5db4434b4926d4e8b57f50023
+DL0043,双笼螺旋绑扎石笼挡墙,DL0043.glb,GLB,47008,26475012,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,0fe77605e8c357f0cd327b4a2fd5f196a1efe164feab833a9c22e12b7c8a841a
+DL0046,山径口 · 孤立巨砾,DL0046.glb,GLB,66122,13535408,Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,f53e7d1bdaa0db8cb1a77390d8528d588007f3950be12ed3f94d4e06920afda3
+DL0047,江滩 · 片岩石床,DL0047.glb,GLB,1291146,47536756,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,d2055adcc85679370b1ad5888e52f3a52e5e84d01742397ba4715b5f2c4dd339
+DL0048,洲头 · 群石浅岸,DL0048.glb,GLB,1096655,41622236,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,5054fb8037b0bcff47114c194ebe0ce7d126fc345b286416e06969999b2c0ba3
+DL0049,湾口 · 砾屑岩台,DL0049.glb,GLB,1086668,41400988,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,8849e9e50bbb600cf0b7c90e70694763feff32142c6b7723dfa696e3e2273ea5
+DL0050,汀岸 · 横向石组,DL0050.glb,GLB,813464,32900532,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,f8d59997531ab55cea69b84bef3a149909d8609963cd7d1f21930a737b688aaf
+DL0051,滨水岩径 · 风蚀崖肩,DL0051.glb,GLB,461824,20883980,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,f4e1109219b515d45cb601c48fc941d2395ae74fa6863daf68ebacfceab52cb2
+DL0052,岸崖 · 斜向岩体,DL0052.glb,GLB,943284,35787256,Rob Tuytel,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,41d2ca193a52e677e61dcf18e0fc4b79f9f77c7ca7d24d53da47299d19432624
+DL0053,崖脚 · 突出岩脊,DL0053.glb,GLB,1537926,54094412,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,5603b7603dd5f0d3b64e34e76d29cedf62c4830532e3c49b2c9bbf67cdc23c0c
+DL0059,山腰 · 裸露基岩块,DL0059.glb,GLB,97964,13001652,Greg Zaal、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,08e90d6de8f3dd7cd8a12172d96067164a3bf962dcbb6f6d9eeed947c3d45d41
+DL0060,溪滩 · 风化孤岩,DL0060.glb,GLB,64826,10154828,Jenelle van Heerden、Dario Barresi,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,0420e0fe27b0a3177dce383e1e73cf00ff0f45f99a550cc094f88b12c49424a9
+DL0061,坡口 · 裂隙巨石,DL0061.glb,GLB,59066,10124716,Jenelle van Heerden,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,6a60528c49b467708851aa43a6621c1c11e6550597181c4d971b1dcf0d276523
+DL0063,谷底 · 广底漂石,DL0063.glb,GLB,109114,13240640,Greg Zaal、Jenelle van Heerden,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,6f5f9008aa1e96f426ba22c1b7ac14841b388f9eac9585875c7eaea99f913054
+DL0065,山崖 · 风化岩墙,DL0065.glb,GLB,94369,11195844,Jenelle van Heerden、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,5638e0dd9b19cc976615e4825f1733aaf9c874c8f506cc8eff2d06f36436215d
+DL0066,山崖 · 裸露崖头,DL0066.glb,GLB,194080,15517040,Dario Barresi、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,cb3df0d25fbd0ed74ec62ef69cf616f0ef2b01ea869cbe6565e92fc659f847e7
+DL0072,沙洲 · 缓坡碎石带,DL0072.glb,GLB,739469,30955260,Rob Tuytel、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,e14898e04a7932d755cb159489de7984f0c83b1a40a08090c015c525d24d86a3
+DL0073,园径 · 风化驻足石,DL0073.glb,GLB,53520,10132728,Dario Barresi、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,4e15a7a9ebfc2f366881838ff89c544422b03575fe3fcb26be1c23c90be8041d
+DL0074,岸角 · 炸裂块岩,DL0074.glb,GLB,1260423,46130940,Rob Tuytel、Rico Cilliers,CC0 1.0,由所列来源重建三维几何与表面材质。,0ce563a18af9aed56c30f327597c5fb0c26becd45006bf0c44c193a4a4b1b6fe
+DL0080,砂土边坡 · 破碎岩块,DL0080.glb,GLB,85716,12106732,Greg Zaal、Jenelle van Heerden,CC0 1.0,由所列来源重建三维几何与表面材质。,480376204d4c308df7f1598a59a54b0da7732966df231f7765795adf43b8b885
+DL0081,山径坡脚 · 外露松根,DL0081.glb,GLB,162693,26718880,Rob Tuytel,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,3b24917ef239099c009dfcc3ddfddb3962ee87213b4e8e5070f14edee3e8a3c7
+DL0096,山径 · 抛石急流槽,DL0096.glb,GLB,45400,32708464,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,1f4ec9bcbea24572cf3aee7083329658839d5ea150c8529a43e9e50e20a9e768
+DL0107,半山 · 嵌地枕木园路,DL0107.glb,GLB,34966,18697464,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,abe340090fd49c18ba2fdb4d98764a434d1c4c1c422e967dea9924e1cfb62ba8
+DL0113,杭州西站 · 道路井筒防坠网剖面,DL0113.glb,GLB,45552,17170960,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,c8ad5c36c7df6455409665b073edf1202059ca013e024b4398774bd5db992d5c
+DW0021,立姿虎斑猫,DW0021.glb,GLB,765012,36977600,Grab3D,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,0b9d83ea649d5598206ad7dc9156a5d6d2ced7927ac2e475f15ac452e35d2b08
+DW0022,立姿短毛犬,DW0022.glb,GLB,329190,18864452,Grab3D,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,27f4d894e432aa31dc8f2d71d2e478364ae7bc5146812b2205ac7e20d56fde2a
+DW0023,白尾鹿雄鹿,DW0023.glb,GLB,745466,36180400,Grab3D,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,db3121551535e972b57b146d703349f14d4d82f6f2463bd01e1c20390ebf50cf
+DW0025,月斑蓑鲉,DW0025.glb,GLB,546363,19905360,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,08244bf0b3bf6944c52eafab8f8646c136d4e62f51f146b3942f068449611aff
+DW0034,黑鲷,DW0034.glb,GLB,888065,37922828,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,8b32979077a9ac1fad5a5f4571198cf3b6aa556aabd524cd748f266f50e74fe5
+DW0035,魁蚶,DW0035.glb,GLB,778989,40367544,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,7e42c0337c498ce071bc78ef36ae7de391ad7afe812d8b26631e07b01a7d4c2a
+DW0041,石蜑螺,DW0041.glb,GLB,460060,20154072,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,5a6c0efd4ed9bb7f40598a2ab9c14263a8e9d2bc4e4f22701a985ad93c2c23ed
+DW0043,日本熊蝉,DW0043.glb,GLB,286458,16082548,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,4fba95e42259c6be34d0200cf5b505bdf9d0f3b25bdf3106774e1039dfc3b86b
+DW0045,青蛤,DW0045.glb,GLB,805229,31418084,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,edea71461338f46e1f39c6a890b4b3438e8a522a599d77fe38c2f1d4191f92fd
+DW0046,鲤,DW0046.glb,GLB,1473190,63003908,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,3cd56f44535d2c7400495f57bc53273c8844917ed0af648535c0e56dd4980c33
+DW0048,中华大锹雌虫,DW0048.glb,GLB,298398,14356480,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,1a284dd9ad2ef41894c5bd7ca0132418c221acef5d72ba90d9f993b09757ccec
+DW0049,扁锹甲,DW0049.glb,GLB,268893,12597120,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,d5ca0423328515813308e840e6ac5208df2ffc5b8fe29b082c58f0c98cb3dc79
+DW0051,中华姬兜虫,DW0051.glb,GLB,204540,10063616,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,1b49fd247d08d5c6c6886e8d3a0585aa06c64fca7c73211ebf3f0d677e87ff06
+DW0055,寒蝉,DW0055.glb,GLB,225498,12677552,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,7851635f706ffaa72876f1be074cfca3edcba33f9e9777d26ba21e6868125905
+DW0057,鲻,DW0057.glb,GLB,976442,40738732,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,2769d70a6c76ed38eb5917c6077f19fce0638f385f81f79bd5756316086bb306
+DW0067,香鱼,DW0067.glb,GLB,491875,21797964,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,18bb4147900872a702fb0376122c165134ef50714abd37793c95d5b6a81d582c
+DW0068,福寿螺,DW0068.glb,GLB,656830,25417528,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,1694dfb30895c799a133a1ccdce95e6c9a197bd68b8271eef5ee61bd7a0d8bcf
+DW0069,克氏原螯虾,DW0069.glb,GLB,528397,26388588,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,916b080a4b6b7d923e27ce376492951031067ccdcbb59f26ec056a4a89ed5640
+DW0070,麦穗鱼,DW0070.glb,GLB,437637,19940780,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,a18656d1126dfbb369ca75e8f6ac184cde9f46c95c9aa08b61f739d12efb1ef0
+DW0071,虎斑颈槽蛇,DW0071.glb,GLB,310646,14316796,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,7969c2f186bf5db5fb116dc4eabf54323e20d5fcacd9304fa9cf9715f89b8721
+DW0073,高体鳑鲏,DW0073.glb,GLB,376156,18873924,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,039cc874d0caf1ab9edaaeae51823965b8b67832245373088107d0c14767b7ca
+DW0074,日本异色花金龟,DW0074.glb,GLB,210641,10321860,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,68315a650142ff229a5c633bf7eee4da23a421092d320e33592995cffabe1be4
+DW0076,黑丽翅蜻,DW0076.glb,GLB,186795,10928996,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,49eef19015eee601e2ba23c3d789c2a786576879365835554c24b24f9febf0ee
+DW0077,彩石鮈,DW0077.glb,GLB,547182,24846640,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,cefcc596113c992193d0d21e8d9f7cb96d519f6d3eed667900d2b67c07fe2faf
+DW0078,日本蜈蚣属标本（暂定种）,DW0078.glb,GLB,181586,10207892,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,c8612fb9d05c6ac98dbe5156e7b8fc414edb81a3dba288097634af195643522b
+DW0082,彩龟,DW0082.glb,GLB,886049,38489520,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,ccb064eccd9d0f58b63193e9dda354fd498aa6b354ff1e203bb947b331c723d2
+DW0083,双叉犀金龟,DW0083.glb,GLB,342097,15806688,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,4fb688a73c3331bb7e9489b0e26a154bac332bc92edbe32e0ff9a36282a2f290
+DW0086,金环胡蜂,DW0086.glb,GLB,375616,19217280,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,32524e951abd2311347d3acfa4624fd31ece7d05fe720923fd4af3833d7a4cbc
+DW0087,宽鳍鱲,DW0087.glb,GLB,685937,30142708,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,862761289817690af40d867d946336a814f5e1f34961f1082f479734e4d9b431
+DW0091,日本方头鱼,DW0091.glb,GLB,765423,34002972,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,2aaf9f183101eec5b838ae1e32a7aeefdc55dbc045e3692ace98f19864fc6eab
+DW0095,四角蛤蜊,DW0095.glb,GLB,274234,12378968,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,d341732b4cfea7040e1e550d0570d2a55275f38b619f5c3b79dac0c57fe4149b
+DW0097,鳃金龟属标本,DW0097.glb,GLB,187985,9415552,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,304bb739448fccefdb2d7ec94a4eb8fd1c55594c730f096fac55f41efa5d56c0
+DW0099,真鲷,DW0099.glb,GLB,661380,28920604,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,e6d6b9a7b533b83a16d695ce753c3768387572d93b5f146279e6ad377ef899a9
+DW0100,日本黄脊蝗,DW0100.glb,GLB,243959,14073352,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,2c420f68fdd684eeec296438790ee55c6333dfc36a79b3159095f663a4881263
+DW0102,锯天牛,DW0102.glb,GLB,192468,9841156,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,4769a4ee0b645b6537348308e337ff1f122a4118cfde14bd1029d0b39e2a492b
+DW0103,脉红螺,DW0103.glb,GLB,679470,30810584,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,bb3574f56fc1a9b4eafb3c65fb3d8bcf18bc7176e780af79d78f71b80ea2ceef
+DW0104,菲律宾蛤仔,DW0104.glb,GLB,593040,24590560,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,aff09050769f1581263e42e2d07e94b0709a6b41b064ba739e24a1b66697e3cf
+DW0106,金乌贼,DW0106.glb,GLB,1205504,50920320,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,56251437bb4e4e7b21f072c718cd7618f36674ce4530bba08c7ae3ff75947660
+DW0108,日本竹荚鱼,DW0108.glb,GLB,686063,29584156,ffish.asia / floraZia.com,CC BY 4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,93832ba884cc6c76035b2b73682bc56faabdee50d143c48c39714d63ce30de41
+JZ0001,龙门天井厅宅,JZ0001.glb,GLB,56510,10642952,代码生成世界 contributors,南空原创部分保留所有权利,按本项目存档导出，保留原有几何和材质。,70dc0efccd1ee73ecea8acd43b9067d3316cf0655c4e498596d9ad1c734333c5
+JZ0037,石渠水磨坊,JZ0037.glb,GLB,41054,7727284,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,7ef761ee0fedff407491ae597fbaa38cbc270a4d4b17a596f60c128c9b62e434
+JZ0040,奥因斯上磨坊,JZ0040.glb,GLB,1000093,34805460,Katie Wolfe,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,38695cdf9cf63774b974193a8fe16987c74fd69208d2fe19f5f9eeb2cf7a88e9
+JZ0055,肯特韦尔庄园陶窑,JZ0055.glb,GLB,269427,11438928,Beer Knight,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,978024afc4bd07d40de6b6e22179054b736654e0ad75ca27e4064f6c020a1c63
+JZ0058,西里尔与美多德教堂山墙,JZ0058.glb,GLB,249046,11014232,VR3D.CZ | Libor Telupil,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,234227c48203eb7a14cbe0649ac0c4fcb33d3c305e10c5b923d1d3ffc7621c18
+JZ0063,巴尔的摩公园银行,JZ0063.glb,GLB,932391,41172012,Katie Wolfe,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,63058198f27a31fd2fb112d4ff537b41cb9f06222835aeafbaadca4321f52ed6
+JZ0064,普罗维登储蓄银行柱廊入口,JZ0064.glb,GLB,869593,34786316,Katie Wolfe,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,d6a72f84390ffb891b29d7b56641615001b1f7088d32c6ef41be4a616541ab6d
+JZ0066,巴尔的摩南区旧警署,JZ0066.glb,GLB,1538565,63020988,Katie Wolfe,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,c58ba62fb0ba187edf1a9f794a3ad91bcce0de1c544560a069b487b1c3e3f4cb
+JZ0067,东大道污水泵站,JZ0067.glb,GLB,997128,49508072,Katie Wolfe,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,a1182573bd932aef545bb4eac8ed7cdc82ccb62b03321d6f947e369be2c5cf0e
+JZ0073,圣塞巴斯蒂昂蓝花砖小堂,JZ0073.glb,GLB,1866831,68638060,carlos faustino,CC BY 4.0,GLB沿用作者归档文件，产品图从文件实渲。,b8521c0918a26cfe93bf9ffe2fd6a397860812afb02edfb6331da72cfa1d2674
+JZ0085,南屏山二层木钟楼,JZ0085.glb,GLB,238328,14662416,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,3ef139ef98015374cc02697798c6790ee683af23f10125cf874bc86d3bc6081a
+JZ0089,灯芯巷八棱经幢,JZ0089.glb,GLB,38148,5011680,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,5f557cc0d7d0766a9938effd535eba7cbc675dac573689a3d3c4dead6023ae53
+PJ0012,修车摊锈蚀钢轮辋,PJ0012.glb,GLB,16440,21788324,John Hutcheson,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,e2cf455a41195ce62f7a992c3e24a55c44dd2f736cd7ab67aaad8b292a6a4686
+PJ0013,旧货摊便携电影摄影机,PJ0013.glb,GLB,18682,21703720,"James Ray Cock, Jenelle van Heerden",CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,ad24c503f9aa53ce8699924328b9e615b67bf88c2adc4d6ba393ed84db2fef0d
+PJ0015,钢木步道长椅,PJ0015.glb,GLB,12500,57160204,Stuart Attenborrow,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,da5532ad3a8d9c7a1afe8d98327ca0cf082cdee8c92436e6ec38c0294f07873a
+PJ0017,旧漆铸铁消防栓,PJ0017.glb,GLB,43158,20192800,Gonçalo Felício,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,e6a647416bda6cd4d2f7610a86a6aaf8bd04e324ee2d2360b082cfc9f2c2dab4
+PJ0018,混凝土道路隔离墩,PJ0018.glb,GLB,60928,31374932,Amal Kumar,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,ea94f21ea1ad4c8190c1369eeff251fddd6d83c2d40a67daa0e2cd2985920bc8
+PJ0019,壁挂公共电话,PJ0019.glb,GLB,48132,10697184,UM JOORIN,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,2115aafaf596bb9562ec949a595c062d4965c6b119bd1d04e44260da1b3f41e9
+PJ0038,壁挂盘管水喉,PJ0038.glb,GLB,11684,9696748,Kuutti Siitonen,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,cf2d875a990a4a780c5c09cf44d488c518f2886506ef92555c51a49f4c1be338
+PJ0040,藤编收货篮,PJ0040.glb,GLB,22276,8602484,Kuutti Siitonen,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,53b86a9f938633d3350d171121e07213c1e49cd5ef0cdc62434cc443a8306384
+PJ0042,传统对门木柜,PJ0042.glb,GLB,15668,7418104,Kirill Sannikov,CC0 1.0,由所列来源重建三维几何与表面材质。,ae40a736e922fb7cf17c5740544aa6aaca9e6b10754c61ef6319e9ac43f794b5
+PJ0044,木作长条案,PJ0044.glb,GLB,13648,8633336,Kirill Sannikov,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,4b86f0ab74eb92db29ce69658ef845fc22fa450e20ab26c6dcb4ad9390ce8013
+PJ0055,游园借用轮椅,PJ0055.glb,GLB,40252,3413356,Garreth Dean,CC0 1.0,由所列来源重建三维几何与表面材质。,32d8d610e80d42af034ca895d6903bfef383de9cdf2f84e33e984a1e58661106
+PJ0056,河岸救生圈,PJ0056.glb,GLB,10728,9345284,Hank Kaamura,CC0 1.0,由所列来源重建三维几何与表面材质。,c73c2e49201539af5516843ad1c3c29894f139487f04e45ce84afe86e775a0ec
+PJ0066,周转果蔬筐,PJ0066.glb,GLB,18320,9362108,PierreB3D,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,3dcb77866e5359f90043b6debf512077b22ab6af5a2afde1c140fbd0c2eca4f5
+PJ0070,翻盖修理工具柜,PJ0070.glb,GLB,13360,7921960,Yann Kervran、John Hutcheson,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,bc75f2483d51f8785cf26db1ade90d31c7c0aea17b6bdfe6c5d861664bbec532
+PJ0073,带盘工具推车,PJ0073.glb,GLB,29394,10198380,Savva Zakharov,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,dd06da898fda707abb4192666926eb974886241b7ec48aa4ec84c16f641f261d
+PJ0080,台式立钻,PJ0080.glb,GLB,58526,10386860,Viktor,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,529866c63f13ff4335f6197473edaa50ccd9bd0283ec455d2f0200a683ab8aa2
+PJ0082,管道维修钳,PJ0082.glb,GLB,10746,10582880,Will Evarts,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,0a6b5d042bc27492b4256c324ec6bef4bfc1adcc0309bdf25a8e34331425004f
+PJ0084,旧式电水壶,PJ0084.glb,GLB,14838,7714500,SV Garip,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,d83d14a5db31f3b5d4ac746086d6f3c2dc8ea7983e2aefc91f5f28de584fdd23
+PJ0091,手提双喇叭录音机,PJ0091.glb,GLB,10168,9217316,Thomas Paul Mouilleron,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,c147dccf0af49245cc08cba31c503391661a9dea8c057fcc7bfe88046c1e4c40
+PJ0094,桌面国际象棋,PJ0094.glb,GLB,76920,19130172,Riley Queen,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,6a54721369c129f6157c76f2cf674afca2e2af65593883d857510332e8749bfb
+PJ0095,展柜光学显微镜,PJ0095.glb,GLB,20631,6065540,Luis José Fernández Rodríguez,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,79f15e1858abf7a06f0cd1f25a8f1ee5c090dd68667dc24d6cb31410d6e10c7f
+PJ0105,小型胶片放映机,PJ0105.glb,GLB,33521,8103628,PeterM,CC0 1.0,由所列来源重建三维几何与表面材质。,01e26f69304f0c2cadac969304b5dfa0f7b6462b1fa96f1f8c9947e519ccd66a
+PJ0115,湿地观鸟双筒望远镜,PJ0115.glb,GLB,19248,5434644,Derek Wight,CC0 1.0,由所列来源重建三维几何与表面材质。,7d95ea18ade6524a2c915d724daffb862211dfa322625a5e7522f23cda7a2dbf
+PJ0116,老工坊立柱台式钻床,PJ0116.glb,GLB,21842,6700808,Harsh Vardhan Singh,CC0 1.0,由所列来源重建三维几何与表面材质。,0c0a387750f3cc525fba6f59d8efa20facc3cb7795694d55952fa93101c6761c
+RW0001,绿条纹衫步行者,RW0001.glb,GLB,4999954,538911304,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,916bf0499b91b34fdcc2054a87301402c8ad666d29b6d76c81eb7d8c567b4595
+RW0003,抱臂等候的人,RW0003.glb,GLB,4999900,464087932,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,5fee99c2cbe91330b8ca6af81d12f4105e8aa64744bcd96ca9fb0dab5b56f5a9
+RW0004,慢跑者,RW0004.glb,GLB,4999935,375198488,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,d5db0db4e5d72260a4b7f1efd157668fc5394cc6b6cf75924a983e0a9d67d33b
+RW0006,整理夹克的人,RW0006.glb,GLB,4999990,458553780,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,202a90bb520a5be613dcfd21f245accbc1f2ecec7fb87fd8f9bcb5151860bf14
+RW0007,侧身指路的人,RW0007.glb,GLB,4999957,452530924,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,fe9c8d0147e0a4ce527f62699893dc2859f85bb29c3e68e98cad8823aa6b8e27
+RW0009,灰开衫步行者,RW0009.glb,GLB,4999934,431708412,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,b9a38aafad86c3fd1e79a1e7687738c72add3bdc3decd905a21835f8b4e190c7
+RW0010,手搭外套的行人,RW0010.glb,GLB,5000056,245042576,Digital Reality Lab,CC BY 4.0,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留原扫全部网格与原尺寸 PNG。多角度预览经过地面和鞋底整理，原扫保留扫描地面。,9f10d6a601bd632b132554a545412cd4da7c2310d3bea78375f7b7fac778e211
+RW0011,格纹衬衫男子,RW0011.glb,GLB,299954,28292832,Artec Group Inc. / Artec 3D,CC BY 3.0 Unported,静态全身扫描，保留原始网格和原尺寸 PNG。下载保留木台和原生 4K PNG，预览移除了木台。,549574b6e98136f035ad48c3353900aba20ecf51ace73f09e020095cae88c441
+RW0012,屈臂展示的训练者,RW0012.glb,GLB,764896,70112388,Artec Group Inc. / Artec 3D,CC BY 3.0 Unported,静态全身扫描，保留原始网格和原尺寸 PNG。保留原扫全部网格和原生 8K PNG。,1e445e1b00eb1f5facd20eb95aefbe57c121d934e248236cb0154573ab4c9d60
+SM0002,香樟,SM0002.glb,GLB,17430436,72503764,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,2c51cad2faa931c7ea837d4843c44c0b6776d535e8be8037e452d931d853b612
+SM0003,白堤碧桃,SM0003.glb,GLB,2412010,36270752,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,c79f947c7fb4bbfa5ea78c444161f411d108bd2ff898399e13cd62c2b2189021
+SM0005,白堤垂柳,SM0005.glb,GLB,826572,31592712,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,8f21bdf8cae327f29bace0623c04b88fe1180c36f15784b2e12439a8f75271f4
+SM0023,箭袋树 · 分叉株,SM0023.glb,GLB,150124,21780488,James Ray Cock、Dario Barresi、Rico Cilliers,CC0 1.0,从作者公开模型整理为当前交付文件，保留原作者署名。,ef017a5f1851b32183b672e7e2477e389a829cdcdc6ff30fc8ee9967f8562685
+SM0033,杨树朽桩与劈裂木纤维,SM0033.glb,GLB,244965,12942392,axonite,CC BY 4.0,复用固定版本归档 GLB 原件，全貌和局部从该文件实渲。,53cccfa0fc8b738678d4b07377afa14c07bb3b6c5cb93d1982a0950faf11f51b
+SM0034,鹅耳枥倒木根盘,SM0034.glb,GLB,601483,31534804,matousekfoto,CC BY 4.0,复用固定版本归档 GLB 原件，全貌和局部从该文件实渲。,fc24cb20874935eecca4b4f9e3374e7c147bd09822cca7e5e3449c60d408adb1
+SM0035,云杉采伐迹地木桩,SM0035.glb,GLB,378856,21914868,matousekfoto,CC BY 4.0,复用固定版本归档 GLB 原件，全貌和局部从该文件实渲。,ba9c329371b14b14ae3d0d775d334f6127e8c1f1beaaa6a49c17e0b2767c5f94
+SM0045,浴鹄湾南天竹,SM0045.glb,GLB,7872346,11927812,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,9302ac1920704f1691382b5b84a56c362609555e02661edae3d9b7df39f7fa76
+SM0049,山茶带叶花枝,SM0049.glb,GLB,817121,36462960,ffish.asia / floraZia.com,CC0 1.0,移除 Cube_2 独立色标，保留花枝。去除独立色标节点及对应网格、材质和贴图，保留原样本的几何、UV 和两张原始贴图。,72b3bdb14244c014522d3aaae55bac2fce298c2582f18dd8d44b24c7d50aded5
+SM0054,杭州紫薇 · 秋季果序,SM0054.glb,GLB,643008,29165932,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,411446df66436a587a173dbff93c319997b17d3de795e3d03e24927bc2b91691
+ST0005,桥西河埠 · 磨石水阶,ST0005.glb,GLB,249965,32425812,"代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,59a3bd4a93997413c7d3a8bbd433a1181d0381e30cbf6e88f472f6ed6164cf54
+ST0012,砾床泉眼,ST0012.glb,GLB,698130,24822916,Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,bd3381e26b52b47f92e09015b2b2bb9bd5ecef5f94073b1715b66e019ced8bec
+ST0013,苔石浅濑,ST0013.glb,GLB,289763,21832020,Rob Tuytel (river_small_rocks)；Rico Cilliers (river_small_rocks)；Kless Gyzen (rock_moss_set_01)；代码生成世界（水体预制件与组合）,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,d01d616763798af2d95519e55d7582732d60b45bf4bd728ee624c1320f138588
+ST0015,双汊砾洲,ST0015.glb,GLB,487939,40320300,Amal Kumar (ganges_river_pebbles)；Greg Zaal (namaqualand_boulders_01)；Jenelle van Heerden (namaqualand_boulders_01)；代码生成世界（水体预制件与组合）,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,e8d7686bceca245ad309858240f66bce1d378489b30fbc691f0ed62b47bfca70
+ST0022,苔石裂隙渗泉,ST0022.glb,GLB,283584,24780028,eye-candy.xyz (forest_floor)；Kless Gyzen (rock_moss_set_02)；代码生成世界（水体预制件与组合）,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,40d6695607660ab73077b828febdefcd558fb6c0b244426bf954ad1e179340ed
+ST0059,钱塘江 · 抛石护脚,ST0059.glb,GLB,439612,62038172,"代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,8e66b6b67cbd621196cd556340efd5f461e1364314efc2009ec9f4497fa946fe
+ST0060,溪口 · 冲豁卵石堰,ST0060.glb,GLB,381036,60532116,"代码生成世界 contributors；扫描 Dario Barresi, Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,7f5d06842dce7d7302d841b3e81429ae9dfb0916fc8a4c814de9b21dba53bad2
+ST0079,纵沟蚀槽石床,ST0079.glb,GLB,274462,29476876,"Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,391b867f72985fd615c09668125100122f67328b2d0af823668470ab551bbb9e
+ST0086,山溪双弧岩台薄跌,ST0086.glb,GLB,346320,33210732,"Code Generated World contributors；Kless Gyzen, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,dc3d77a64872c9909151c1dbc6037de02d31ed6c08f7b9c383ea323216907ecd
+ST0087,交错柴排沉滩缓流,ST0087.glb,GLB,310562,26080204,Code Generated World contributors；Rob Tuytel,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,133513c01706b8063b7fa2fd67b4798af2ea356261c5cbd5aeac7ba7cc03aae0
+ST0089,三潭印月石标基座湖面,ST0089.glb,GLB,258458,37131172,"Code Generated World contributors；Dario Barresi, Dimitrios Savva, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,53eb691a9f80c12d2675d54271db4f28aa86f9c4bc1d9f8122a643af2d5dcc48
+ST0090,粗床绕石洄游旁渠,ST0090.glb,GLB,310664,40866844,"Code Generated World contributors；Dimitrios Savva, Kless Gyzen, Rico Cilliers, Rob Tuytel",南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,4a46fd7a17b6b68d875f72d43e35fd8c35b54df928ccc678d8f2a0d4b2a4df0c
+TQ0006,西溪荷盘晨露,TQ0006.glb,GLB,280158,8383300,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,dab5870ace3e51821f97dfe49cb769a78714f801c5c1616ff346cf8d5161b164
+TQ0007,龙井茶芽辐射霜,TQ0007.glb,GLB,339880,12020700,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,3132a710bc3a7f9d0245326f761888363f4c92e22e584bd4c9fa2ca7d1db5bac
+TQ0011,左峰渐低积云,TQ0011.vdb,VDB,,17468785,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,c91381781adc353f26a25d6cb6c9e254f47b89db04d2e99d289ae0e7d545945c
+TQ0012,连峰宽底积云,TQ0012.vdb,VDB,,20159892,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,219e9afa0396388da334bf47f25f323ba21b06cfa98d2d5490a483a1a140318e
+TQ0013,离散云絮与厚云塔,TQ0013.vdb,VDB,,17727036,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,33e789b91dc050801e32f9c8cabe8392434dbe992db009bcb34d2c0df78b51be
+TQ0014,双翼缓丘积云,TQ0014.vdb,VDB,,16198165,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,c7ae50d9be4537284f9ada2e700ce8b54aa08aadb2719a54368c37032a3b3e26
+TQ0015,暗腹翻涌积云,TQ0015.vdb,VDB,,21389004,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,00800bd41f090702352c99de8f079aa70cefd6f8ea76f4fd7624059ee5b193bb
+TQ0016,横展多塔积云,TQ0016.vdb,VDB,,18832787,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,3c416cd2ca163e5bbc87911975806312d65b1e39a9ef83f2cd74f152efeadbee
+TQ0017,叠顶蜂巢积云,TQ0017.vdb,VDB,,21606926,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,400fd5fd53208e45041dfa22b4d9701fb8aa27c09fdf51b051d2c0098ea0d40b
+TQ0018,双核相连积云,TQ0018.vdb,VDB,,16358457,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,991826cf4c7515d15b49299b6e9e878a0f92f817adacd3ef2df05ec6dd2c7ce9
+TQ0019,中央孤峰积云,TQ0019.vdb,VDB,,17151725,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,5bb542eb0d7d863ce1aae894f47a095559d9cccb996b3ef231f65a4960201b5e
+TQ0020,鞍口双峰积云,TQ0020.vdb,VDB,,17204740,JangaFX,CC0 1.0,保留原始体积密度场。全库轻量预览只展示外部形态。,05bdc59f23d4888cb0d1d06f7d087e91b3312d91ac2259181b165289dc692d96
+TQ0041,背阴木梁白霜,TQ0041.glb,GLB,982216,33324564,代码生成世界 contributors / Rob Tuytel,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,fca9a977b2d21238825f1bd67ebbc76a619013f00ccab059b42d8d43078f0df0
+TQ0042,脚印里融雪成浆,TQ0042.glb,GLB,347686,14219504,代码生成世界 contributors / Rob Tuytel,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,98c2ec3866f4aa3c6395100934df487d847837e7bbcdf861b0b48cd9ba890100
+TQ0046,冷铜管壁的外凝结露,TQ0046.glb,GLB,72640,3962948,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,3d8554802c9508ebdbf6b465111a245468f6070e36a7c0367d9aafa937410244
+TQ0048,马格德堡公园岩群残雪,TQ0048.glb,GLB,407361,18754712,insomnia333,CC BY 4.0,增加落地变换，原始网格与照片纹理保留。,8a8cf1e57fe0d99b0a67428173dcd706acd0346117d7469e6afea1484b1d5554
+TQ0056,受湿收束的冠毛种序,TQ0056.glb,GLB,67952,1269416,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,e43b75c5f3c00fa48078aa24fcde39783aceeb2467ea74f3a801a33a2b673311
+TQ0058,冻胀抬起的嵌砖边口,TQ0058.glb,GLB,210284,30201500,代码生成世界 contributors / Dario Barresi / Rico Cilliers / Rob Tuytel / Lennart Demes / ambientCG,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,aac8aafce6f8bbc91165d269f0f8ba7accbd92576cbc7e1fd8750027215f8440
+TQ0059,软雪上的破碎融冻硬壳,TQ0059.glb,GLB,209380,28389276,代码生成世界 contributors / Lennart Demes / ambientCG,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,364dd19bda15626e86e5eb5eab1db1976c52eb6c17d8fcf9cc60363147642a3b
+TQ0065,林道车辙滞留雨水,TQ0065.glb,GLB,318183,14112700,matousekfoto,CC BY 4.0,保留作者扫描网格和照片贴图，调整根节点使其居中落地。,62a4b54fbd002e013e5751a745004c329803b0795405e312d47f802c0440faab
+TQ0066,足印周围的退水干裂泥层,TQ0066.glb,GLB,688475,24950068,PeterFalkingham,CC-BY-4.0,从作者公开模型整理为当前交付文件，保留原作者署名。,d71ba6f1bd350056aeba786734c1d3745b6691fe26bf92b8dbf599f0af14625a
+TQ0067,浅洼封冻气泡列,TQ0067.glb,GLB,146738,24706384,代码生成世界 contributors / Rob Tuytel / Dario Barresi / Rico Cilliers,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,c59cc97e6c19f91473d7f2ed0488cdd7db17261867346d8e3374da437e5eaf3e
+TQ0070,初雨冲击砂滩的浅坑与湿砂核,TQ0070.glb,GLB,83000,20954112,代码生成世界 contributors / Rob Tuytel / Dario Barresi,南空原创部分保留所有权利,由所列来源重建三维几何与表面材质。,d5c62bd8f0a4efe9955b408dc28f48572659823def12cc04bdbaa7c40b4f5c24
+TQ0076,新安江晨雾里的绞缆索眼,TQ0076.glb,GLB,602328,12845380,代码生成世界 contributors,南空原创部分保留所有权利,原创程序生成。,23621ad4b33153a317fce4f2e6af13b7c8d45e1f33b220bc84ae3b6ef64beef9

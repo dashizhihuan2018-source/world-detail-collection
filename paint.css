@@ -1,0 +1,71 @@
+#paint select{border:1px solid var(--line);padding:10px 12px;border-radius:7px;background:#fff;max-width:100%}
+#paint #paintSave{border:0;background:var(--green);color:white;font-weight:600;padding:12px 20px;border-radius:8px}
+
+#paint{padding:0;width:min(1160px,95vw);max-height:94dvh;max-width:none;border:none;border-radius:15px;box-shadow:0 12px 64px #10251e55}
+#paint>header,.paint-head,.paint-rgb,.paint-nav,#paintTolerance label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#paint>header{padding:19px 26px;border-bottom:1px solid var(--line)}
+#paint h2{font-size:clamp(18px,2vw,25px);margin:3px 0 0;letter-spacing:-.025em;line-height:1.25}
+#paintId{color:var(--muted);font:12px var(--mono);letter-spacing:.055em}
+#paint button,.paint-exit{font-size:14px;padding:8px 12px;border-radius:7px;border:1px solid var(--line);background:var(--paper);white-space:nowrap}
+#paint button:hover{filter:brightness(.93)}
+#paint button:disabled{opacity:.53;cursor:default}
+#paint button[aria-pressed=true]:not([data-color]){background:var(--green);color:#fff}
+.paint-layout{display:grid;grid-template-columns:minmax(0,1fr) 348px}
+.paint-view{background:#dfe2db;position:relative;min-height:460px;overflow:hidden}
+#paintCanvas{width:100%;height:100%;position:absolute;inset:0;touch-action:none}
+#paintLoading{position:absolute;top:46%;text-align:center;width:100%;padding:0 10px}
+.paint-nav{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);gap:6px}
+.paint-nav button{box-shadow:0 2px 10px #20362e0c}
+#paintControls{padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+#paintControls select{width:100%;min-width:0;text-overflow:ellipsis;font-size:14px}
+#paintPalette{display:grid;grid-template-columns:repeat(6,1fr);gap:11px}
+#paintPalette button{border:1px solid #0002;aspect-ratio:1;border-radius:50%;padding:0;width:100%}
+#paintPalette button[aria-pressed=true]{outline:2px solid var(--green);outline-offset:2px}
+.paint-rgb{background:white;border:1px solid var(--line);border-radius:7px;padding:6px 10px;margin:3px 0 10px}
+#paintHex{width:7.8em;font:16px var(--mono);background:transparent;border:0}
+#paintColor{padding:0;border:0;background:none;width:45px;height:32px;cursor:pointer}
+#paint p,.paint-rgb span,#paintTolerance,#paintStatus{font-size:13px;line-height:1.55;color:var(--muted);margin:0}
+#paintRange{flex:1;accent-color:var(--green)}
+#paint .paint-tail{margin-top:auto;text-align:center;padding-top:10px}
+#paint #paintSave{width:100%;padding:15px 8px;font-size:16px;margin:9px 0}
+#paintStatus{min-height:1.6em;overflow-wrap:anywhere}
+@media(max-width:760px){
+ #paint{max-height:98dvh;width:98vw}
+ #paint>header{padding:10px 15px}
+ .paint-layout{display:block}
+ .paint-view{min-height:0;height:clamp(222px,36dvh,390px)}
+ #paintCanvas{height:calc(100% - 42px)}
+ .paint-nav{bottom:7px}
+ #paintControls{padding:12px 17px;gap:8px}
+ #paintPalette{max-width:370px;align-self:center;width:100%;gap:7px 12px}
+ #paintPalette button{max-width:40px;justify-self:center}
+ #paint button:not(#paintSave):not([data-color]){padding:6px 10px;font-size:13px}
+ #paint h2{font-size:17px}
+ .paint-rgb{padding:2px 9px;margin:0}
+ #paint .paint-tail{padding:0}
+ #paint #paintSave{margin:4px 0;padding:11px 6px}
+}
+
+#paint{background:var(--paper);color:var(--ink);overscroll-behavior:contain}
+#paint #paintRemember{font-size:12px;padding:5px 9px}
+#paint button{min-width:0}
+#paint button:not([data-color]){line-height:1.45}
+#paint #paintRetry{margin-top:16px}
+#paint #paintSave:disabled{opacity:.58}
+#paint .paint-head{gap:5px}#paint .paint-head strong{font-size:15px}
+#paint #paintTolerance[hidden]{display:none!important}
+#paintControls[inert]{opacity:.55}
+#paint:focus{outline:0}
+#paintCanvas{height:calc(100% - 45px)}
+@media (max-width:370px){
+ #paint .paint-head strong{font-size:13px}
+ #paint button:not([data-color]):not(#paintSave){font-size:12px;padding:5px}
+ #paint #paintControls{padding:11px}#paint .paint-rgb span{font-size:12px}
+}
+@media (max-height:570px) and (orientation:landscape){
+ #paint .paint-layout{display:grid;grid-template-columns:minmax(0,1fr) 289px}
+ #paint #paintControls{max-height:calc(94dvh - 69px);overflow:auto;padding:12px}
+ #paint .paint-view{height:calc(94dvh - 69px);min-height:185px}
+ #paint>header{padding:9px 14px}#paint h2{font-size:16px}
+ #paint button:not([data-color]){font-size:12px;padding:6px 8px}
+}

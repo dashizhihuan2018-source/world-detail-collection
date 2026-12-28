@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102f29">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="Nankong">
+<meta name="description" content="代码生成世界原面数精选。按原编号浏览临建、住宅等专题，查看成品细节、下载 GLB 与 VDB，在浏览器里调车漆。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' 'sha256-6p13ug9Y/2TWPZMF0aIT0xv2TqxNkp62hhuZFDN2uAM='; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data:; img-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'">
+<title>原面数精选 · 代码生成世界</title>
+<link rel="icon" type="image/svg+xml" href="brand.svg">
+<link rel="stylesheet" href="world.css">
+<link rel="stylesheet" href="paint.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="world.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="definitions">
+ <symbol id="sym-world" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13.2"/><ellipse cx="16" cy="16" rx="6.3" ry="13.2"/><path d="M3 16h26M5.7 7.8q10 5.7 20.6 0M5.7 24.2q10-5.7 20.6 0"/></symbol>
+ <symbol id="sym-go" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="sym-right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+ <symbol id="sym-down" viewBox="0 0 24 24"><path d="M12 3v16M5 12l7 7 7-7"/></symbol>
+ <symbol id="sym-get" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></symbol>
+ <symbol id="sym-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="sym-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="sym-paint" viewBox="0 0 24 24"><path d="M4 10V5a1 1 0 0 1 1-1h12v6H4Zm13-3h3v6h-9v3m-1.4 0h2.8v5H9.6Z"/></symbol>
+ <symbol id="sym-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z"/></symbol>
+ <symbol id="sym-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5m-9 5v10"/></symbol>
+</svg>
+<a class="skip" href="#library">跳到模型图鉴</a>
+<header class="mast">
+ <div class="wrap nav">
+  <a class="brand" href="./"><svg><use href="#sym-world"/></svg>代码生成世界</a>
+  <nav aria-label="专题导航">
+   <a class="navLib" href="#library">模型图鉴</a>
+   <a href="?collection=linjian#library" data-collection="linjian">临建设计</a>
+   <a href="?collection=housing#library" data-collection="housing">住宅设计</a>
+   <a href="#files" id="goFiles">配套文件</a>
+   <button data-info>使用说明</button>
+  </nav>
+  <a class="back" href="../code-generated-world/">全库轻量预览 <svg><use href="#sym-go"/></svg></a>
+ </div>
+</header>
+<main id="top">
+ <section class="intro" aria-labelledby="headline">
+  <div class="wrap spread">
+   <div class="lead">
+    <div class="eyebrow"><span></span>模型典藏 <i>/</i> 01</div>
+    <h1 id="headline">原面数<span>精选</span></h1>
+    <p id="introText">从全库选出 187 件近景成品。保留原有网格，<br class="wide">可直接下载，也可以先给车辆换个颜色。</p>
+    <div class="ctime"><span id="phase">限免一年</span><span id="calendar">至 2027 年 12 月 28 日</span></div>
+    <div class="leadactions">
+     <a class="browse" href="#library">浏览精选 <svg><use href="#sym-down"/></svg></a>
+     <button class="onDark" id="startPaint" data-paint="CL0082" hidden><svg><use href="#sym-paint"/></svg>试试车漆</button>
+    </div>
+   </div>
+   <figure class="feature">
+    <button class="stage" id="stage" data-detail="CL0082" aria-label="查看日产 Micra 小型车">
+     <img id="featureImg" fetchpriority="high" src="images/CL0082-0.webp" width="1200" height="800" alt="日产 Micra 小型车">
+     <span class="plate" id="plate">CL0082</span>
+     <span class="lens"><svg><use href="#sym-go"/></svg></span>
+    </button>
+    <figcaption><div aria-live="polite"><strong id="subject">日产 Micra 小型车</strong><span id="caption">94,329 三角面</span></div>
+     <div class="slide">
+      <button id="prev" aria-label="上一件"><svg class="flip"><use href="#sym-right"/></svg></button>
+      <span id="pos">01 / 04</span>
+      <button id="next" aria-label="下一件"><svg><use href="#sym-right"/></svg></button>
+     </div>
+    </figcaption>
+   </figure>
+  </div>
+ </section>
+ <section class="wrap library" id="library" aria-labelledby="title">
+  <div class="groupbar" id="groups" aria-label="按专题浏览"></div>
+  <div class="libraryTop">
+   <div><h2 id="title">全品类精选</h2><span id="total" aria-live="polite"></span></div>
+   <div class="tools">
+    <label class="search"><svg><use href="#sym-search"/></svg><input id="query" maxlength="80" type="search" autocomplete="off" placeholder="搜索编号、模型或作者" aria-label="搜索编号、模型或作者"></label>
+    <select id="order" aria-label="排序方式"><option value="chosen">精选顺序</option><option value="name">编号顺序</option><option value="faces">面数从多到少</option><option value="size">文件从小到大</option></select>
+   </div>
+  </div>
+  <p id="collectionNote" hidden></p>
+  <div class="categories" id="categories" aria-label="按分类筛选"></div>
+  <div class="subservice"><div id="secondary"></div><button id="reset" hidden>清空筛选</button></div>
+  <div id="notice" role="status" hidden></div>
+  <noscript>请启用 JavaScript 浏览图鉴。作品作者和文件信息可在<a href="CREDITS.md">署名清单</a>中查阅。</noscript>
+  <div id="grid" aria-busy="true"><p>正在读取模型图鉴…</p></div>
+  <div class="pages" id="pages"></div>
+ </section>
+ <section class="support" id="files" aria-label="配套文件与选角">
+  <div class="wrap">
+   <div class="suppHead"><div><h2>配套文件 <span id="fileCount"></span></h2><p>单独列出材质、环境光和正射影像，保留作者及许可信息。</p></div><button id="toggleFiles" aria-expanded="false" aria-controls="suppList">查看文件 <svg><use href="#sym-down"/></svg></button></div>
+   <div id="suppList" hidden><div id="fileFilters" class="categories"></div><div id="fileTable"></div></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap footer">
+ <div>© 2026 Nankong <span>·</span> 代码生成世界</div>
+ <div><button data-cast>选角参考</button><button data-info>下载与许可</button><a href="https://github.com/dashizhihuan2018-source/world-detail-collection/blob/main/CREDITS.md" target="_blank" rel="noopener">作者与出处</a><a href="#top">回到顶部 ↑</a></div>
+</footer>
+<dialog id="detail" aria-labelledby="detailName"></dialog>
+<dialog id="info" aria-labelledby="infoTitle">
+ <header class="bar"><h2 id="infoTitle">下载与许可</h2><button data-close aria-label="关闭说明"><svg><use href="#sym-close"/></svg></button></header>
+ <div class="readme">
+  <h3 id="infoState">本期限免一年</h3>
+  <p>限免至北京时间 2027 年 12 月 28 日结束。开放期间无需登录或付款，直接从本站 GitHub 仓库下载。到期关闭下载入口，不会自动扣款。</p>
+  <h3>原面数与轻量预览</h3>
+  <p>下载提供项目保留的 177 件 GLB 和 10 件 OpenVDB 体积文件。三角面统计包含场景实例。全库另有轻量三维预览，方便快速看造型。部分作品在整理时去除了展台或修补了部件，详情中有对应说明。</p>
+  <h3>如何保存新车漆</h3>
+  <p>点击「改车漆」，自由选色或点选车身材质，再点「一键下载改色 GLB」。编辑器在当前设备上处理原面数模型。手机内存不足时，可直接下载原色成品。</p>
+  <h3>使用作品</h3>
+  <p>南空原创部分限免期间可以下载、保存和个人编辑。项目使用、再分发或商用请另行联系作者。第三方作品沿用各自许可。分享 CC BY 作品时请注明作者、出处、许可和修改内容。</p>
+  <div class="readlinks"><a href="https://github.com/dashizhihuan2018-source/world-detail-collection/blob/main/CREDITS.md" target="_blank" rel="noopener">按编号查看署名 ↗</a><a href="DIMENSIONS.csv" download>面数清单 CSV ↓</a><a href="SHA256SUMS.txt" download>文件校验 SHA-256 ↓</a></div>
+ </div>
+</dialog>
+<dialog id="casting" aria-labelledby="castName">
+ <header class="bar"><h2 id="castName">选角参考</h2><button data-close aria-label="关闭选角"><svg><use href="#sym-close"/></svg></button></header>
+ <div class="castbody">
+  <div class="castphotos"><img loading="lazy" src="images/cast-silhouette.webp" alt="上海女郎坐姿全身参考"><img loading="lazy" src="images/cast-details.webp" alt="眼镜、发髻和领口细节"></div>
+  <h3>戴眼镜的民国上海女郎</h3>
+  <p>作者原件待补。现保留两张坐姿参考图，未计入精选模型。</p>
+  <p><a href="https://sketchfab.com/RiceBeBe" target="_blank" rel="noopener">角色作者 aribb ↗</a> · <a href="https://sketchfab.com/3d-models/shang-hai-style-lady-in-glasses-2e4260a3cdd5402f954ed2d932536e7d" target="_blank" rel="noopener">Shang Hai Style Lady in glasses ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+  <p>代码生成世界使用原作品 W4 的第 0 帧渲染。复用时请保留作者和许可，并注明修改。</p>
+ </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
