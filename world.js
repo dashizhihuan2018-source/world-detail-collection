@@ -1,5 +1,5 @@
 // Copyright © 2026 Nankong. 保留所有权利
-import {available,ended,files,missing,setSeason} from './season.js';
+import {available,ended,files,missing,setSeason} from './season.js?v=hd6';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=(n,cl='')=>'<svg aria-hidden="true" class="'+cl+'"><use href="#sym-'+n+'"/></svg>';
@@ -41,7 +41,7 @@ function feature(step=0){
  $('startPaint').dataset.paint=n;$('startPaint').hidden=!available(a.file);
 }
 function front(){
- $('phase').textContent=phaseLabel();$('calendar').textContent=ended()?'本期下载入口已关闭':'至 2027 年 12 月 28 日';
+ $('phase').textContent=phaseLabel();$('calendar').textContent=ended()?'本期下载入口已关闭':'至 2027 年 12 月 30 日';
  $('infoState').textContent=phaseLabel();
  const num=assets.filter(a=>!missing(a.file)).length;
  $('introText').innerHTML=available()?('从全库选出 '+num+' 件近景成品。保留原有网格，<br class="wide">可直接下载，也可以先给车辆换个颜色。'):('浏览 '+num+' 件近景成品，查看作品细节和作者信息。');
@@ -107,14 +107,14 @@ function show(n,update=true){
  const a=byId.get(n);
  detail.classList.toggle('small',!a||missing(a.file));
  if(!a||missing(a.file)){
-  detail.innerHTML=header('<h2 id="detailName">'+n+'</h2>')+'<div class="unlisted"><h3>本期精选暂未提供这个编号</h3><p>可以在总库查看轻量预览，或浏览其他精选成品。</p><br><a href="'+preview(n)+'">前往全库 ↗</a></div>';
+  detail.innerHTML=header('<h2 id="detailName">'+n+'</h2>')+'<div class="unlisted"><h3>本期精选暂未提供这个编号</h3><p>可以在总库查看高精度模型，或浏览其他精选成品。</p><br><a href="'+preview(n)+'">前往全库 ↗</a></div>';
  }else{
   const visual='<div class="imageArea" style="--bg:'+a.background+'"><img id="shot" alt=""><div class="photoTools">'+(a.shots>1?Array.from({length:a.shots},(_,i)=>'<button data-shot="'+i+'" aria-label="切换到视角 '+(i+1)+'">'+(a.shots===5?pad(i+1):i===0?'全貌':'近景')+'</button>').join(''):'')+'</div></div>';
   const scans=a.category==='people',name=esc(a.name);
   const details='<div class="detailFacts"><div><small>'+(a.triangles?'三角面 · 含实例':'体积')+'</small><b>'+(a.triangles?number(a.triangles):'OpenVDB')+'</b></div><div><small>文件大小</small><b>'+size(a.bytes)+'</b></div><div><small>格式</small><b>'+a.format+'</b></div></div>';
   const code='<div class="meta"><div class="authorRow">'+esc(a.author)+' · <a href="'+cc+'#'+n.toLowerCase()+'" target="_blank" rel="noopener">'+esc(a.license)+' ↗</a></div><details><summary>处理记录与文件校验</summary><p>'+esc(a.change)+'</p><span>SHA-256</span><code>'+a.hash+'</code><button class="codeCopy" data-digest>复制校验值</button></details></div>';
   const buttons='<div class="actions">'+downloadTag(a.file,'下载 '+(a.editor?'原色 ':'')+a.format,'primary')+(a.editor?paintTag(n,'action'):'')+'</div>';
-  detail.innerHTML=header('<div class="idline"><b>'+n+'</b><span>'+categories[a.category]+'</span></div>')+'<div class="viewgrid">'+visual+'<div class="rightPanel"><h2 id="detailName">'+name+'</h2><p>'+esc(a.description)+'</p>'+(scans?'<p class="note">'+esc(a.change)+'</p>':'')+details+buttons+(!ended()?'<a class="see" href="'+preview(n)+'" rel="noopener" target="_blank">'+icon('box')+'全屏轻量预览 '+icon('go')+'</a>':'')+'<p class="freeNote">'+(available(a.file)?'限时免费 · 免登录 · 截至 2027 年 12 月 28 日':phaseLabel())+'</p>'+(a.viewNote?'<p>'+esc(a.viewNote)+'</p>':'')+code+'</div></div>';
+  detail.innerHTML=header('<div class="idline"><b>'+n+'</b><span>'+categories[a.category]+'</span></div>')+'<div class="viewgrid">'+visual+'<div class="rightPanel"><h2 id="detailName">'+name+'</h2><p>'+esc(a.description)+'</p>'+(scans?'<p class="note">'+esc(a.change)+'</p>':'')+details+buttons+(!ended()?'<a class="see" href="'+preview(n)+'" rel="noopener" target="_blank">'+icon('box')+'全屏高精度模型 '+icon('go')+'</a>':'')+'<p class="freeNote">'+(available(a.file)?'限时免费 · 免登录 · 截至 2027 年 12 月 30 日':phaseLabel())+'</p>'+(a.viewNote?'<p>'+esc(a.viewNote)+'</p>':'')+code+'</div></div>';
   setPhoto(0);
  }
  if(!detail.open)detail.showModal();
@@ -129,7 +129,7 @@ async function edit(n,update=true){
  if(!detail.open)show(n,false);
  if(update)change({asset:n,paint:'1'},location.hash,true);
  try{
-  editor=await import('./paint.js?r=2');
+  editor=await import('./paint.js?v=hd6');
   if(request!==editSeq||!detail.open||current!==n||!available(a.file))return;
   editor.openPaint(n,()=>{
    if(request===editSeq&&current===n&&detail.open)change({asset:n,paint:''},location.hash);

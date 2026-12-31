@@ -1,5 +1,5 @@
 // Copyright © 2026 Nankong. 保留所有权利
-import {available} from './season.js';
+import {available} from './season.js?v=hd6';
 const sha256=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('');
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const abort=()=>{throw new DOMException('已退出车漆编辑','AbortError')};

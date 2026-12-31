@@ -2,8 +2,8 @@
 import * as THREE from 'three';
 import {GLTFLoader} from './vendor/viewer-tools.js';
 import {studio,disposeObject} from './studio.js';
-import {loadVehicle,recolor,paintedFile} from './paint-engine.js?r=2';
-import {available} from './season.js';
+import {loadVehicle,recolor,paintedFile} from './paint-engine.js?v=hd6';
+import {available} from './season.js?v=hd6';
 const by=id=>document.getElementById(id);
 const ui=document.createElement('dialog');
 ui.id='paint';ui.setAttribute('aria-labelledby','paintName');
